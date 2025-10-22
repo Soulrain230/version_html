@@ -1,0 +1,57 @@
+<link rel="stylesheet" href="/componentes/navbar.css" />
+
+<nav class="navbar">
+  <div id="contenedor_logo">
+    <a href="/" data-page="modulos">
+    <img src="/Imagenes/Logo_SIF_2_2021_Sombra.png" id="logo" hr/>
+    </a>
+  </div>
+
+  <div class="user-info">
+    
+    <div id="contenedor_name"><span id="name"></span></div>
+    
+    <div id="contenedor_foto_perfil">
+      <img src="" alt="Foto de perfil" id="profile-pic" />
+      <div class="dropdown" id="user-dropdown">
+        <p id="email"></p>
+        <p id="phone"></p>
+        <p id="job"></p>
+        
+        <button id="btn-config">Configuracion</button>
+        <div id="popup-config">
+          <div class="popup-contenido-config">
+            <h3>Configuracion</h3>
+            <div id="serlectores">
+              <label for="temas-selector">Selecciona un tema:</label>
+              <select id="temas-selector">
+                <option value="claro">Claro</option>
+                <option value="oscuro">Oscuro</option>
+                <option value="intermedio">Intermedio</option>
+              </select>
+                <label for="fuente-selector">Fuente:</label>
+                <select id="fuente-selector">
+                  <option value="Segoe UI">Segoe UI</option>
+                  <option value="Tahoma">Tahoma</option>
+                  <option value="Verdana">Verdana</option>
+                  <option value="Arial">Arial</option>
+                  <option value="sans-serif">Sans-serif</option>
+                </select>
+                <label for="tamaño-selector">Tamaño de fuente:</label>
+                <select id="tamaño-selector">
+                  <option value="14px">14px</option>
+                  <option value="16px">16px</option>
+                  <option value="18px">18px</option>
+                  <option value="20px">20px</option>
+                </select>
+            </div>
+              <button id="guardar-config">Guardar configuración</button>
+            <button id="cerrar-popup">Cerrar</button>
+          </div>
+        </div>          
+
+        <a href="#" id="logout-btn">Cerrar sesión</a>
+    </div>
+    </div>
+  </div>
+</nav>

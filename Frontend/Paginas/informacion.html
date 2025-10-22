@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="../css/info.css" />
+  <link rel="stylesheet" href="../css/modulos_cards.css" />
+  <link rel="icon" href="../Imagenes/Logo_SIF_2_2021_Sombra.png" type="png">
+  <title>Bienvenido</title> 
+</head>
+<body>
+  <div id="navbar-container"></div>
+  <main id="main-content"></main>
+  <script type="module">
+    import { cargarNavbar } from '/js/cargarNavbar.js';
+    cargarNavbar().then(async () => {
+      const modulos = await import('../js/modulos_cards.js');
+      modulos.mostrarModulos();
+    });
+  </script>
+</body>
+</html>

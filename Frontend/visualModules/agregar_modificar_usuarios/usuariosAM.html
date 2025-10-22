@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Agregar/Modificar Usuarios</title>
+  <script>
+  document.documentElement.classList.add('tema-cargando');
+  </script>
+
+  <link rel="stylesheet" href="../../css/estandar.css">
+  <link rel="icon" href="../../Imagenes/Logo_SIF_2_2021_Sombra.png" type="png">
+</head>
+<body>
+  <div id="navbar-container"></div>
+  <h2>Agregar/Modificar Usuarios</h2>
+  <div id="container-am">
+    <div id="top-section-am">
+      <div id="agregar-usuario-container">
+        <button id="mostrar-form-btn" hidden>Agregar Nuevo Usuario</button>
+        <form id="usuario-form" >
+        
+        <div id="alerta-mensaje"></div>
+        <div>
+          <label>ID: <input type="text" id="usuario-id"/></laberl> 
+          <label>Usuario: <input type="text" id="usuario"  autocomplete="username" /></label>
+          <label>Email: <input type="email" id="email"  autocomplete="email" /></label>
+          <label>Password: <input type="password" id="password"  autocomplete="current-password" /></label>
+        </div>
+
+        <fieldset  id="modulos-fieldset">
+          <legend>Módulos y permisos</legend>
+          <div id="modulos-list"></div>
+        </fieldset>
+
+        <button type="submit">Guardar</button>
+      </form>
+      </div>
+      
+      <div id="estadisticas-usuarios">
+        <p id="total-usuarios">numero total de usuarios: </p>
+        <p id="total-activos">numero de usuarios activos:</p>
+        <p id="total-inactivos">numero de usuarios inactivos</p>
+        <p id="total-bloqueados">numero de usuarios bloqueados</p>
+      </div>
+    </div>  
+      <!-- <div id="table-container-am"> -->
+        <div id="filtros-usuarios">
+          <input type="text" id="busqueda-usuario" placeholder="Buscar usuario o email..." style="width: 90%; margin: 1rem auto; display: block;" />
+          <label for="filtro-estado">Filtrar por estado:</label>
+          <select id="filtro-estado">
+            <option value="">Seleccione</option>
+            <option value="activos">Activos</option>
+            <option value="inactivos">Inactivos</option>
+            <option value="bloqueados">Bloqueados</option>
+          </select>
+
+          <label for="filtro-tipo">Filtrar por tipo de usuario:</label>
+          <select id="filtro-tipo">
+            <option value="">Seleccione</option>
+            <option value="clientes">Clientes</option>
+            <option value="empleados">Empleados</option>
+          </select>
+        </div>
+        
+        <h3>Usuarios existentes</h3>
+        <table >
+          <thead>
+            <tr>
+              <th>Usuario</th>
+              <th>Email</th>
+              <th>Estado</th>
+              <th>Módulos</th>
+              <th>Acciones</th>
+            </tr>
+          </thead>
+          <tbody id="cuerpo-tabla"></tbody>
+        </table>
+      <!-- </div> -->
+  </div>
+  <script type="module">
+    import { cargarNavbar } from '/js/cargarNavbar.js';
+    cargarNavbar();
+  </script>
+  <script type="module" src="../../visualModules/agregar_modificar_usuarios/usuariosAM.js"></script>
+  
+</body>
+</html>

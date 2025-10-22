@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Historial de Inicios de Sesión - Admin</title>
+  <link rel="stylesheet" href="../../css/estandar.css">
+  <link rel="icon" href="../../Imagenes/Logo_SIF_2_2021_Sombra.png" type="png">
+</head>
+<body>
+  <div id="navbar-container"></div>
+  <h2>Historial de Inicios de Sesión - Admin</h2>
+  <form id="form-agregar">
+    <div id="alerta-mensaje"></div>
+    <input type="hidden" id="registro-id" />
+    <h3 id="form-titulo">Agregar Registro</h3>
+    <input id="correo" placeholder="Correo" required>
+    <input id="ip" placeholder="IP" required>
+    <input id="device" placeholder="Dispositivo" required>
+    <button type="submit" id="form-btn">Agregar</button>
+  </form>
+  <hr>
+  <input type="text" id="busqueda-historial" placeholder="Buscar por correo, IP, dispositivo y Para fecha YYYY-MM-DD" style="width: 90%; margin: 1rem auto; display: block;" />
+  <table >
+    <thead>
+      <tr>
+        <th>Correo</th>
+        <th>IP</th>
+        <th>Dispositivo</th>
+        <th>Fecha inicio de sesion</th>
+        <th>Fecha cierre de sesion</th>
+        <th id="acciones-header">Acciones</th>
+      </tr>
+    </thead>
+    <tbody id="cuerpo-tabla"></tbody>
+  </table>
+  <script type="module">
+    import { cargarNavbar } from '/js/cargarNavbar.js';
+    cargarNavbar();
+  </script>
+  <script type="module" src="../../visualModules/historial_inicios/admin.js"></script>
+</body>
+</html>

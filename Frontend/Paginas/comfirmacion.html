@@ -1,0 +1,36 @@
+<!-- Fronted/paginas/confirmacion.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/confirmar.css" />
+    <title>Comfirmacion de Usuario</title>
+    <link rel="icon" href="../Imagenes/Logo_SIF_2_2021_Sombra.png" type="png">
+</head>
+<body>
+    <div id="particles-js"></div>
+    
+    <script src="../js/particles.min.js"></script>
+    <script src="../js/particles-conf.js"></script>
+
+    <div class="cabeza">
+        <h1 class="titulo">Comfirmacion de Usuario</h1>
+    </div>
+    
+    
+    <div class="contenedor">
+        <div class="columna">
+            <img class="perfil" src="../Imagenes/Usuario_default.png"   />
+        </div>
+        <div class="columna">
+            <form class="formulario" action="/auth/confirmar" method="POST">                
+                <h3>Se ha enviado a su correo una clave de confirmacion</h3>
+                <input type="password" name="codigo" id="saiferComfirmacion" placeholder="clave de confirmacion" required />
+                <button type="submit" class="btn btn-primary btn-block btn-large">Ingresar</button>
+
+            </form>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,45 @@
+#main-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2em;
+  justify-content: center;
+  margin-top: 2em;
+}
+.modulo-card {
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  width: 220px;
+  height: 260px;
+  padding: 16px;
+  text-align: center;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  transition: box-shadow 0.2s;
+  cursor: pointer;
+  margin: 12px;
+  
+  
+}
+.modulo-card:hover {
+  box-shadow: 0 4px 16px rgba(0,0,0,0.25);
+}
+.modulo-img {
+  margin-top: 15%;
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+.modulo-link {
+  display: inline-block;
+  margin-top: 1em;
+  padding: 0.5em 1em;
+  background: #0078d4;
+  color: #fff;
+  border-radius: 4px;
+  text-decoration: none;
+}
+.modulo-link:hover {
+  background: #005fa3;
+}

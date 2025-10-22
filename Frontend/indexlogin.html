@@ -1,0 +1,37 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<link rel="stylesheet" href="css/login.css" />
+<link rel="icon" href="../../Imagenes/Logo_SIF_2_2021_Sombra.png" type="png">
+<title>SIFOMI</title>
+</head>
+
+
+<body>
+<div id="particles-js"></div>
+
+<script src="js/particles.min.js"></script>
+<script src="js/particles-conf.js"></script>
+
+<div class="LogoI">
+<img src="Imagenes/Logo_SIF_2_2021.png" width="580" height="244" />
+</div>
+
+<div class="login">
+    <div id="alerta-mensaje"></div>
+    <form onsubmit="return false;">
+        <input type="email" id="email" placeholder="Correo Electronico" required="required" />
+        <button type="button" class="btn btn-primary btn-block btn-large"
+        id="loginBtn">Ingresar</button>
+    </form>
+</div>
+
+
+<script type="module">
+import { mostrarError } from './componentes/alertas.js';
+window.mostrarError = mostrarError;
+</script>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

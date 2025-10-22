@@ -1,0 +1,25 @@
+{
+  "name": "login-app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@azure/msal-node": "^3.7.2",
+    "@microsoft/microsoft-graph-client": "^3.0.7",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "express-session": "^1.18.2",
+    "express-useragent": "^1.0.15",
+    "isomorphic-fetch": "^3.0.0",
+    "mongodb": "^6.19.0",
+    "mongoose": "^8.18.0",
+    "nodemailer": "^7.0.6"
+  }
+}
